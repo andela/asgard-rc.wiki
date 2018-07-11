@@ -30,4 +30,4 @@ The description of the PR should contain the following headings and their corres
 ```
 # Example
 
-
+![Pull request example](images/pr-example.png)
