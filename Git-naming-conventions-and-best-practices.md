@@ -28,6 +28,21 @@ The description of the PR should contain the following headings and their corres
 #### Screenshots (if appropriate)
 #### Questions:
 ```
-# Example
+### Example
 
 ![Pull request example](images/pr-example.png)
+
+## Commits
+Commits should be atomic and they should be made with the format:
+
+`[story-type #[pivotal-tracker-id]] Description of task that has been implemented.`
+
+`story-type` - Indicates the context of the branch. Should be one of:
+
+* Feature
+* Bug
+* Chore
+
+### Example
+
+`[Feature #111504652] Add status code assertion in tests`
