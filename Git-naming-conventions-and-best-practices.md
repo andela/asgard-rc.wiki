@@ -26,7 +26,6 @@ The description of the PR should contain the following headings and their corres
 #### Any background context you want to provide?
 #### What are the relevant pivotal tracker stories?
 #### Screenshots (if appropriate)
-#### Questions:
 ```
 ### Example
 
