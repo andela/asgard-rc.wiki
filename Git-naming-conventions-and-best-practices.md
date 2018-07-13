@@ -35,12 +35,14 @@ The description of the PR should contain the following headings and their corres
 ## Commits
 Commits should be atomic and they should be made with the format:
 
-`story-type(scope): short commit heading
+```
+story-type(scope): short commit heading
 
 - description of task 1 that has been implemented.
 - description of task 2 that has been implemented.
 
-[footer-text #story-id]`
+[footer-text #story-id]
+```
 
 `story-type` - Indicates the context of the branch, should be one of:
 
