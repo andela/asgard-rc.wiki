@@ -46,10 +46,23 @@ story-type(scope): short commit heading
 
 `story-type` - Indicates the context of the branch, should be one of:
 
-* Feature
-* Bug
-* Chore
+* feat
+* bug
+* chore
+
+`footer-text` - Indicates the state of the task, should be either of:
+
+* Finishes - used for both `chores` and `bugs`
+* Delivers - used for `features`
+
+`Note` - all texts should be in `lowercase`, except for the `scope` that can be `camel cased`
 
 ### Example
 
-`[Feature #111504652] Add status code assertion in tests`
+```
+feat(readmeFile): add circle ci badge
+
+- add the circle ci badge markdown to top of readme file.
+
+[Delivers #15543353]
+```
